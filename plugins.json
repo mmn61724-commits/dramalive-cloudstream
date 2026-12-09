@@ -1,0 +1,16 @@
+[
+  {
+    "url": "https://mmn61724-commits.github.io/dramalive-cloudstream/DramaLive.cs3",
+    "status": 1,
+    "version": 1,
+    "apiVersion": 1,
+    "name": "DramaLive",
+    "internalName": "DramaLive",
+    "authors": ["Instinct"],
+    "description": "Live channels from an FG code, an M3U playlist or an Xtream login. Fill in whichever source you have in the extension settings.",
+    "repositoryUrl": "https://github.com/mmn61724-commits/dramalive-cloudstream",
+    "tvTypes": ["Live"],
+    "language": "ar",
+    "fileSize": 33278
+  }
+]
