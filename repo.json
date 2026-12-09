@@ -3,6 +3,6 @@
   "description": "DramaLive extension: live channels from an FG code, an M3U playlist or an Xtream login.",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://mmn61724-commits.github.io/dramalive-cloudstream/plugins.json"
+    "https://raw.githubusercontent.com/mmn61724-commits/dramalive-cloudstream/main/plugins.json"
   ]
 }
